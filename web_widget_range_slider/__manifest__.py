@@ -3,9 +3,8 @@
     "summary": "Adds a slider widget for float fields",
     "category": "web",
     "version": "18.0.1.0.0",
-    "author": "Miguel Martinez Lopez, Odoo Community Association (OCA)",
+    "author": "Miguel Martinez Lopez",
     "license": "AGPL-3",
-    "website": "https://github.com/OCA/web",
     "depends": ["web"],
     "assets": {
         "web.assets_backend": [
