@@ -6,7 +6,7 @@
     "author": "Miguel Martinez Lopez",
     "license": "Other OSI approved licence",
     "website": "https://github.com/holasoftware/odoo_range_slider_widget",
-    "images": ["static/description/main_screenshot.png"],
+    "images": ["static/description/main_screenshot.jpg"],
     "depends": ["web"],
     "assets": {
         "web.assets_backend": [
